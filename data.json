@@ -1,7 +1,7 @@
 {
   "adultPin": "1818",
   "tmdbKey": "7fa3199c6795f6aef6bc70e650d3f5d0",
-  "syncUrl": "",
+  "syncUrl": "https://raw.githubusercontent.com/ZIRMI/streamvault-data/refs/heads/main/data.json",
   "proxyUrl": "",
   "embedPresets": [
     {
