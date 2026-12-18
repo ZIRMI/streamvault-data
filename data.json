@@ -1,0 +1,40 @@
+{
+  "adultPin": "1818",
+  "tmdbKey": "7fa3199c6795f6aef6bc70e650d3f5d0",
+  "syncUrl": "",
+  "proxyUrl": "",
+  "embedPresets": [
+    {
+      "name": "vixsrc.to (Movie)",
+      "base": "https://vixsrc.to/movie/"
+    },
+    {
+      "name": "vixsrc.to (TV)",
+      "base": "https://vixsrc.to/tv/"
+    },
+    {
+      "name": "vidsrc.party (Movie)",
+      "base": "https://vidsrc.party/embed/movie/"
+    },
+    {
+      "name": "vidsrc.party (TV)",
+      "base": "https://vidsrc.party/embed/tv/"
+    }
+  ],
+  "users": [
+    {
+      "user": "owner",
+      "pass": "ZanOwner2026!",
+      "role": "owner",
+      "expires": null
+    },
+    {
+      "user": "Testing",
+      "pass": "Testing123",
+      "role": "sub",
+      "expires": 1797799908068
+    }
+  ],
+  "movies": [],
+  "feedbacks": []
+}
