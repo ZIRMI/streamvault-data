@@ -1,6 +1,6 @@
 {
   "adultPin": "1818",
-  "trailerAutoplay": false,
+  "trailerAutoplay": true,
   "ownerWa": "",
   "defaultMaxDevices": 2,
   "deviceApiUrl": "https://svp-api.firstnlastf.workers.dev",
@@ -52,6 +52,1098 @@
     "Zanikah": []
   },
   "movies": [
+    {
+      "id": "1384216",
+      "title": "The Dog Stars",
+      "type": "movie",
+      "category": "Action",
+      "categories": [
+        "Action",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1384216",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=-xSxaE1ClEE",
+      "year": "2026",
+      "rating": "7.1",
+      "poster": "https://image.tmdb.org/t/p/w500/5O616X9vmRzQdB68PHzBewPittd.jpg",
+      "story": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+      "cast": [
+        {
+          "name": "Jacob Elordi",
+          "img": "https://image.tmdb.org/t/p/w185/9FGS8AGjVNtpWuUeoipYWR23sRZ.jpg"
+        },
+        {
+          "name": "Josh Brolin",
+          "img": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+        },
+        {
+          "name": "Margaret Qualley",
+          "img": "https://image.tmdb.org/t/p/w185/jStNyMj3acpLuH48awLVLqqlyaV.jpg"
+        },
+        {
+          "name": "Guy Pearce",
+          "img": "https://image.tmdb.org/t/p/w185/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+        },
+        {
+          "name": "Benedict Wong",
+          "img": "https://image.tmdb.org/t/p/w185/yYfLyrC2CE6vBWSJfkpuVKL2POM.jpg"
+        },
+        {
+          "name": "Allison Janney",
+          "img": "https://image.tmdb.org/t/p/w185/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
+        },
+        {
+          "name": "Ewen Bremner",
+          "img": "https://image.tmdb.org/t/p/w185/7ZayRqxxy5JsQpiUPA0iVeRHny6.jpg"
+        },
+        {
+          "name": "Sam Spruell",
+          "img": "https://image.tmdb.org/t/p/w185/5xQOHz3uUy20zsUMABaIsAXKFcI.jpg"
+        },
+        {
+          "name": "James Craze",
+          "img": "https://image.tmdb.org/t/p/w185/hxDWYepyFe0WmpMvuLV2FJXqdpP.jpg"
+        },
+        {
+          "name": "Sai Bennett",
+          "img": "https://image.tmdb.org/t/p/w185/u1kUF1bM6Mppf5SpkqEWV49Ql4i.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1538497",
+      "title": "Hexed",
+      "type": "movie",
+      "category": "Animation",
+      "categories": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1538497",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+      "year": "2026",
+      "rating": "6.5",
+      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "story": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "cast": [
+        {
+          "name": "Hailee Steinfeld",
+          "img": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+        },
+        {
+          "name": "Rashida Jones",
+          "img": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg"
+        },
+        {
+          "name": "Jodie Foster",
+          "img": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg"
+        },
+        {
+          "name": "Walton Goggins",
+          "img": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
+        },
+        {
+          "name": "Henry Winkler",
+          "img": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg"
+        },
+        {
+          "name": "Dan Stevens",
+          "img": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+        },
+        {
+          "name": "Brett Gelman",
+          "img": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg"
+        },
+        {
+          "name": "Tracey Ullman",
+          "img": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg"
+        },
+        {
+          "name": "Stephen Fry",
+          "img": "https://image.tmdb.org/t/p/w185/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg"
+        },
+        {
+          "name": "Samson Kayo",
+          "img": "https://image.tmdb.org/t/p/w185/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1282159",
+      "title": "Let's Have Kids!",
+      "type": "movie",
+      "category": "Comedy",
+      "categories": [
+        "Comedy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1282159",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=VlDR4sACkRc",
+      "year": "2026",
+      "rating": "7.0",
+      "poster": "https://image.tmdb.org/t/p/w500/ciHBHFWAUn9tXNpm5NfDOkcgcMx.jpg",
+      "story": "Two best friends, Emma and Phoebe, decide to get pregnant simultaneously to navigate motherhood together, but their friendship is tested when only one of them conceives.",
+      "cast": [
+        {
+          "name": "Karen Gillan",
+          "img": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+        },
+        {
+          "name": "Zoë Chao",
+          "img": "https://image.tmdb.org/t/p/w185/lHz6ST2vJZcMy3fPlcnl8EqAjO6.jpg"
+        },
+        {
+          "name": "Sam Richardson",
+          "img": "https://image.tmdb.org/t/p/w185/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
+        },
+        {
+          "name": "Max Greenfield",
+          "img": "https://image.tmdb.org/t/p/w185/79w2mSZT8JwYv5ZwjJMDYQbzptE.jpg"
+        },
+        {
+          "name": "KJ Apa",
+          "img": "https://image.tmdb.org/t/p/w185/idpwm8ZdFnndjeQ3mKleF20hvRo.jpg"
+        },
+        {
+          "name": "Mary Steenburgen",
+          "img": "https://image.tmdb.org/t/p/w185/yJhfuqS3yXW7kLSyvRU6n3b35mq.jpg"
+        },
+        {
+          "name": "Ed Begley Jr.",
+          "img": "https://image.tmdb.org/t/p/w185/cdS6hZVabhpQ3UdIK0HNvYXj5IM.jpg"
+        },
+        {
+          "name": "Taylor Misiak",
+          "img": "https://image.tmdb.org/t/p/w185/kBYRhq27LZimfrk5YPiJgmHPfAH.jpg"
+        },
+        {
+          "name": "Amanda Crew",
+          "img": "https://image.tmdb.org/t/p/w185/6mJ90E6aYr6qjGh9sXMNwIRAbC.jpg"
+        },
+        {
+          "name": "Lilly Singh",
+          "img": "https://image.tmdb.org/t/p/w185/5dBOPUqrYIZuKRqpKRsHBdERclp.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1600653",
+      "title": "The 12 Dates of Christmas",
+      "type": "movie",
+      "category": "Comedy",
+      "categories": [
+        "Comedy",
+        "Romance"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1600653",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=AGFqDK6CT0U",
+      "year": "2026",
+      "rating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "story": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
+      "cast": [
+        {
+          "name": "Lucy Hale",
+          "img": "https://image.tmdb.org/t/p/w185/9meaYbWrMOpyIn3sWGTQXKGLiea.jpg"
+        },
+        {
+          "name": "Ian Harding",
+          "img": "https://image.tmdb.org/t/p/w185/xPbPmEZvRnqJsp3r6S8Invnxuv8.jpg"
+        },
+        {
+          "name": "Greer Grammer",
+          "img": "https://image.tmdb.org/t/p/w185/1VvU1zrcPXJ7wLKvHCWaK237OvF.jpg"
+        },
+        {
+          "name": "Paul Ben-Victor",
+          "img": "https://image.tmdb.org/t/p/w185/l7aHF2lKW6VLLFOvMIsVfkCDl1z.jpg"
+        },
+        {
+          "name": "Kahyun Kim",
+          "img": "https://image.tmdb.org/t/p/w185/8EUaizIrUbiZ9IACMDgBD7xKYcz.jpg"
+        },
+        {
+          "name": "Penelope Ann Miller",
+          "img": "https://image.tmdb.org/t/p/w185/oeeeKR5IPch6faXl33ySqTiH42e.jpg"
+        },
+        {
+          "name": "David Lipper",
+          "img": "https://image.tmdb.org/t/p/w185/kgTolRWpTQ7AXzwfRfnVFttzWUF.jpg"
+        },
+        {
+          "name": "Carter Jenkins",
+          "img": "https://image.tmdb.org/t/p/w185/fGVndWC3hgwK1uVrhiyzTUyIaxW.jpg"
+        },
+        {
+          "name": "Zack Pearlman",
+          "img": "https://image.tmdb.org/t/p/w185/ez93T66xMaCycaw5aoh61o6FO2H.jpg"
+        },
+        {
+          "name": "Joanne Wilson",
+          "img": ""
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1421903",
+      "title": "Werwulf",
+      "type": "movie",
+      "category": "Horror",
+      "categories": [
+        "Horror",
+        "Fantasy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1421903",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
+      "year": "2026",
+      "rating": "8.0",
+      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "story": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "cast": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "img": "https://image.tmdb.org/t/p/w185/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+        },
+        {
+          "name": "Lily-Rose Depp",
+          "img": "https://image.tmdb.org/t/p/w185/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+        },
+        {
+          "name": "Willem Dafoe",
+          "img": "https://image.tmdb.org/t/p/w185/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+        },
+        {
+          "name": "Vidal Arzoni",
+          "img": "https://image.tmdb.org/t/p/w185/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+        },
+        {
+          "name": "Bodhi Rae Breathnach",
+          "img": "https://image.tmdb.org/t/p/w185/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+        },
+        {
+          "name": "Ralph Ineson",
+          "img": "https://image.tmdb.org/t/p/w185/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+        },
+        {
+          "name": "Ned Dennehy",
+          "img": "https://image.tmdb.org/t/p/w185/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+        },
+        {
+          "name": "Jack Morris",
+          "img": "https://image.tmdb.org/t/p/w185/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+        },
+        {
+          "name": "Jan Bijvoet",
+          "img": "https://image.tmdb.org/t/p/w185/vEiLdWybj3tt92KN67JCIvYj6vP.jpg"
+        },
+        {
+          "name": "Valeriia Karaman",
+          "img": "https://image.tmdb.org/t/p/w185/qPbtMxEbcNOenBOq1kiHSi7oNcZ.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1375156",
+      "title": "Udta Teer",
+      "type": "movie",
+      "category": "Comedy",
+      "categories": [
+        "Comedy",
+        "Action"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1375156",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=_OoRiGvO02s",
+      "year": "2026",
+      "rating": "6.4",
+      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "story": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "cast": [
+        {
+          "name": "Ayushmann Khurrana",
+          "img": "https://image.tmdb.org/t/p/w185/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg"
+        },
+        {
+          "name": "Sara Ali Khan",
+          "img": "https://image.tmdb.org/t/p/w185/nRtF9kNgIt9q52jy89cyZBimUPs.jpg"
+        },
+        {
+          "name": "Rahul Bose",
+          "img": "https://image.tmdb.org/t/p/w185/6T0xhsganOB8SI48HCGd99XKj9l.jpg"
+        },
+        {
+          "name": "Supriya Pilgaonkar",
+          "img": "https://image.tmdb.org/t/p/w185/zCAqu5hpjvjpC9J1Y9Xs7Di0hUC.jpg"
+        },
+        {
+          "name": "Brijendra Kala",
+          "img": "https://image.tmdb.org/t/p/w185/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg"
+        },
+        {
+          "name": "Ram Kapoor",
+          "img": "https://image.tmdb.org/t/p/w185/9oZ2btv1Sk6XAzosGzrqujutVoK.jpg"
+        },
+        {
+          "name": "Mukul Dev",
+          "img": "https://image.tmdb.org/t/p/w185/lCi90n8qUz0TsHVtfZkX4DRLDA5.jpg"
+        },
+        {
+          "name": "Suhail Nayyar",
+          "img": "https://image.tmdb.org/t/p/w185/sJnZWHoNsQCpIm3XDhmSEYNisyV.jpg"
+        },
+        {
+          "name": "Sandeep Anand",
+          "img": "https://image.tmdb.org/t/p/w185/7OgABgteClDRrhxy0OCbN7Bow6K.jpg"
+        },
+        {
+          "name": "Gulshan Grover",
+          "img": "https://image.tmdb.org/t/p/w185/hmGFOgCnYVUpeY1gTc0gx4QUCOF.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1371730",
+      "title": "Love Language",
+      "type": "movie",
+      "category": "Romance",
+      "categories": [
+        "Romance",
+        "Comedy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1371730",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=hrXydegMePY",
+      "year": "2026",
+      "rating": "7.4",
+      "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
+      "story": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
+      "cast": [
+        {
+          "name": "Chloë Grace Moretz",
+          "img": "https://image.tmdb.org/t/p/w185/yq4rYmaTRC5degaOYmJQFpaiho1.jpg"
+        },
+        {
+          "name": "Anthony Ramos",
+          "img": "https://image.tmdb.org/t/p/w185/gCeRfH3aetIpZwKxe8Wl4ZYcQg5.jpg"
+        },
+        {
+          "name": "Manny Jacinto",
+          "img": "https://image.tmdb.org/t/p/w185/jMbNV4nr5647r6CZJbT6nsnspMz.jpg"
+        },
+        {
+          "name": "Isabel May",
+          "img": "https://image.tmdb.org/t/p/w185/RJ4djIbfvUHXCCgniiAi0ebhED.jpg"
+        },
+        {
+          "name": "Lukas Gage",
+          "img": "https://image.tmdb.org/t/p/w185/xXknCnXtRBmqg38TkMuPFtugt5s.jpg"
+        },
+        {
+          "name": "Billie Lourd",
+          "img": "https://image.tmdb.org/t/p/w185/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg"
+        },
+        {
+          "name": "Chloe Fineman",
+          "img": "https://image.tmdb.org/t/p/w185/pzGIb2jkjeXGhOJryPf2n2w13lI.jpg"
+        },
+        {
+          "name": "Bobbi Althoff",
+          "img": "https://image.tmdb.org/t/p/w185/5RoEGS97jDj6LWPmwdsZJppeRgf.jpg"
+        },
+        {
+          "name": "Morgan Jay",
+          "img": "https://image.tmdb.org/t/p/w185/bOpIClFXHFtUp9W1QDwzHzGIX6K.jpg"
+        },
+        {
+          "name": "Dan Perrault",
+          "img": "https://image.tmdb.org/t/p/w185/pVr6MffUwxBYv5XKLNAJdvRFa5A.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1595124",
+      "title": "Steps",
+      "type": "movie",
+      "category": "Animation",
+      "categories": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1595124",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
+      "year": "2026",
+      "rating": "7.4",
+      "poster": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "story": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+      "cast": [
+        {
+          "name": "Ali Wong",
+          "img": "https://image.tmdb.org/t/p/w185/vpVDlzPIIzgwdO23MbbwvfmPtXQ.jpg"
+        },
+        {
+          "name": "Amanda Seyfried",
+          "img": "https://image.tmdb.org/t/p/w185/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
+        },
+        {
+          "name": "Stephanie Hsu",
+          "img": "https://image.tmdb.org/t/p/w185/8gb3lfIHKQAGOQyeC4ynQPsCiHr.jpg"
+        },
+        {
+          "name": "Nikki Glaser",
+          "img": "https://image.tmdb.org/t/p/w185/zF2UyqN6000VpUkgXVnM9JHuAhW.jpg"
+        },
+        {
+          "name": "Daniel Radcliffe",
+          "img": "https://image.tmdb.org/t/p/w185/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+        },
+        {
+          "name": "Young Mazino",
+          "img": "https://image.tmdb.org/t/p/w185/cRuVRx1DMe2hBkz5pssVqdpCtaQ.jpg"
+        },
+        {
+          "name": "Peter Dinklage",
+          "img": "https://image.tmdb.org/t/p/w185/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+        },
+        {
+          "name": "Bette Midler",
+          "img": "https://image.tmdb.org/t/p/w185/ooPKeoLvwacY6BRj99u7uvZCYlF.jpg"
+        },
+        {
+          "name": "Luis Martinez",
+          "img": "https://image.tmdb.org/t/p/w185/7SFDHneUnbTVbtlN90tKPHIbrVB.jpg"
+        },
+        {
+          "name": "Gwendoline Yeo",
+          "img": "https://image.tmdb.org/t/p/w185/qcT51wtWxdS51q9FQcDC455HrqY.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1625106",
+      "title": "Permafrost",
+      "type": "movie",
+      "category": "Action",
+      "categories": [
+        "Action",
+        "Comedy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1625106",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=G18Dztgn81c",
+      "year": "2026",
+      "rating": "6.6",
+      "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+      "story": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "cast": [
+        {
+          "name": "Björn Gustafsson",
+          "img": "https://image.tmdb.org/t/p/w185/yehsnalYZBB3s5yYbo1RhIIxkdP.jpg"
+        },
+        {
+          "name": "Aliette Opheim",
+          "img": "https://image.tmdb.org/t/p/w185/waFUEGAL58vlAiQe0q3FjdUwsLX.jpg"
+        },
+        {
+          "name": "Bahador Foladi",
+          "img": "https://image.tmdb.org/t/p/w185/iciyiV1tj2osd3JTOInoc24e4r3.jpg"
+        },
+        {
+          "name": "Marie Richardson",
+          "img": "https://image.tmdb.org/t/p/w185/y2zq5XV66m5IKGkPbT5VZ8n0s23.jpg"
+        },
+        {
+          "name": "Vera Vitali",
+          "img": "https://image.tmdb.org/t/p/w185/haEZ30hA9rROlaiUs0IfpDLbWwX.jpg"
+        },
+        {
+          "name": "Peter Eggers",
+          "img": "https://image.tmdb.org/t/p/w185/3Dt2L82P140PgIccGi3KwdaJFE9.jpg"
+        },
+        {
+          "name": "Maria Lundqvist",
+          "img": "https://image.tmdb.org/t/p/w185/tqXgjWEzdBI52z99Bq5lqjd5Z0e.jpg"
+        },
+        {
+          "name": "Jimmy Lindström",
+          "img": "https://image.tmdb.org/t/p/w185/jdeNSmrt0rgrLEXtawYS5RzdfRa.jpg"
+        },
+        {
+          "name": "Fredrik Hiller",
+          "img": "https://image.tmdb.org/t/p/w185/pgQE7NQmzv4y0JnSDuHZ8ndeeqh.jpg"
+        },
+        {
+          "name": "Leo Razzak",
+          "img": ""
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1422041",
+      "title": "LA BOLA NEGRA",
+      "type": "movie",
+      "category": "Drama",
+      "categories": [
+        "Drama",
+        "War"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1422041",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
+      "year": "2026",
+      "rating": "7.8",
+      "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "story": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "cast": [
+        {
+          "name": "Guitarricadelafuente",
+          "img": "https://image.tmdb.org/t/p/w185/pawgiLDdntzzkbIua8kZVR7Styn.jpg"
+        },
+        {
+          "name": "Miguel Bernardeau",
+          "img": "https://image.tmdb.org/t/p/w185/7Hs5wRB9RnDniCRY8EXiH491FlC.jpg"
+        },
+        {
+          "name": "Carlos González",
+          "img": "https://image.tmdb.org/t/p/w185/78Ufexf1EsfFrrexfFkEN5aPkYb.jpg"
+        },
+        {
+          "name": "Milo Quifes",
+          "img": "https://image.tmdb.org/t/p/w185/vniYP6wozDkntBQImES2kJrBSOW.jpg"
+        },
+        {
+          "name": "Lola Dueñas",
+          "img": "https://image.tmdb.org/t/p/w185/i0jGxljHTZ9PzWGhwsrBtvkcJ7f.jpg"
+        },
+        {
+          "name": "Penélope Cruz",
+          "img": "https://image.tmdb.org/t/p/w185/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
+        },
+        {
+          "name": "Glenn Close",
+          "img": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
+        },
+        {
+          "name": "Julio Torres",
+          "img": "https://image.tmdb.org/t/p/w185/oveoXN7fZFIeL5G1fJ7Dk5SJeNc.jpg"
+        },
+        {
+          "name": "Yenesi",
+          "img": "https://image.tmdb.org/t/p/w185/dQd6cPTCqFYnBpITjvjiS92Lywb.jpg"
+        },
+        {
+          "name": "Lorenzo Zurzolo",
+          "img": "https://image.tmdb.org/t/p/w185/aZCIOFckGuxHXbYSQAlgavwOxPU.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1400837",
+      "title": "Other Mommy",
+      "type": "movie",
+      "category": "Horror",
+      "categories": [
+        "Horror"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1400837",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=-mnTITqqiT0",
+      "year": "2026",
+      "rating": "6.6",
+      "poster": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+      "story": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+      "cast": [
+        {
+          "name": "Jessica Chastain",
+          "img": "https://image.tmdb.org/t/p/w185/lodMzLKSdrPcBry6TdoDsMN3Vge.jpg"
+        },
+        {
+          "name": "Jay Duplass",
+          "img": "https://image.tmdb.org/t/p/w185/eUY0JDlqzf5pE9pmdvv4IPU3NYn.jpg"
+        },
+        {
+          "name": "Arabella Olivia Clark",
+          "img": "https://image.tmdb.org/t/p/w185/bwTovaznMIXo9Je01soHBCzmFxn.jpg"
+        },
+        {
+          "name": "Karen Allen",
+          "img": "https://image.tmdb.org/t/p/w185/eJszpndpRzrXbSlz7RUlApoTykn.jpg"
+        },
+        {
+          "name": "Arian Moayed",
+          "img": "https://image.tmdb.org/t/p/w185/hYBqwt0HelUqgKSd1VDUAyvfDME.jpg"
+        },
+        {
+          "name": "Dichen Lachman",
+          "img": "https://image.tmdb.org/t/p/w185/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
+        },
+        {
+          "name": "Sean Kaufman",
+          "img": "https://image.tmdb.org/t/p/w185/9sMkCOJU6tWIoezXBapA58C4qpH.jpg"
+        },
+        {
+          "name": "Adam Silver",
+          "img": "https://image.tmdb.org/t/p/w185/jE3zEMEYflS3adHtF11YqLAwlVI.jpg"
+        },
+        {
+          "name": "Alec Secăreanu",
+          "img": "https://image.tmdb.org/t/p/w185/faV10C9gsWfF7E5HwKoqymhbDPb.jpg"
+        },
+        {
+          "name": "Millie Wood",
+          "img": ""
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1275779",
+      "title": "Disclosure Day",
+      "type": "movie",
+      "category": "Sci-Fi",
+      "categories": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1275779",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=icDuEHSxE-w",
+      "year": "2026",
+      "rating": "7.4",
+      "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "story": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+      "cast": [
+        {
+          "name": "Emily Blunt",
+          "img": "https://image.tmdb.org/t/p/w185/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
+        },
+        {
+          "name": "Josh O'Connor",
+          "img": "https://image.tmdb.org/t/p/w185/iFGxCv7wMaComYR40Mt7fwbfY1k.jpg"
+        },
+        {
+          "name": "Colin Firth",
+          "img": "https://image.tmdb.org/t/p/w185/z6wxnkqSTnzO1tcBui0ss7ehdm9.jpg"
+        },
+        {
+          "name": "Eve Hewson",
+          "img": "https://image.tmdb.org/t/p/w185/1OlMfQrXEujIPTBUWt3AM0J0hJa.jpg"
+        },
+        {
+          "name": "Colman Domingo",
+          "img": "https://image.tmdb.org/t/p/w185/t0cgfvtA7Thxnrtj5baRi656zlc.jpg"
+        },
+        {
+          "name": "Wyatt Russell",
+          "img": "https://image.tmdb.org/t/p/w185/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
+        },
+        {
+          "name": "Henry Lloyd-Hughes",
+          "img": "https://image.tmdb.org/t/p/w185/m8zSYF7KmQS0x0o7wnWSuWLc0LW.jpg"
+        },
+        {
+          "name": "Elizabeth Marvel",
+          "img": "https://image.tmdb.org/t/p/w185/zJaDO2YI0XHeUDB5onVSgAVrvg2.jpg"
+        },
+        {
+          "name": "Hettienne Park",
+          "img": "https://image.tmdb.org/t/p/w185/c5fZeiKZ6magmPWbLJkSjKm5oUX.jpg"
+        },
+        {
+          "name": "Tommy Martinez",
+          "img": "https://image.tmdb.org/t/p/w185/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1255833",
+      "title": "Whalefall",
+      "type": "movie",
+      "category": "Thriller",
+      "categories": [
+        "Thriller"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1255833",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA",
+      "year": "2026",
+      "rating": "7.2",
+      "poster": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "story": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "cast": [
+        {
+          "name": "Austin Abrams",
+          "img": "https://image.tmdb.org/t/p/w185/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
+        },
+        {
+          "name": "Josh Brolin",
+          "img": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+        },
+        {
+          "name": "Elisabeth Shue",
+          "img": "https://image.tmdb.org/t/p/w185/1pmjDSLvOuqKW1P2KRPlpFMeUFe.jpg"
+        },
+        {
+          "name": "John Ortiz",
+          "img": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
+        },
+        {
+          "name": "Jane Levy",
+          "img": "https://image.tmdb.org/t/p/w185/iYyWPOOpZgAqZK6IddSaD4R9QW3.jpg"
+        },
+        {
+          "name": "Emily Rudd",
+          "img": "https://image.tmdb.org/t/p/w185/vVl4ABlqUuh5n1M2B9AOOa9r6kV.jpg"
+        },
+        {
+          "name": "Kamy D. Bruder",
+          "img": "https://image.tmdb.org/t/p/w185/zClbeBZWyCogpRZz9zRQnBSl5X9.jpg"
+        },
+        {
+          "name": "Mark Meloro Jr.",
+          "img": ""
+        },
+        {
+          "name": "Sam Franich",
+          "img": ""
+        },
+        {
+          "name": "Nicholas Gould",
+          "img": ""
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1137888",
+      "title": "The Man with the Bag",
+      "type": "movie",
+      "category": "Family",
+      "categories": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1137888",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "year": "2026",
+      "rating": "6.6",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "story": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "cast": [
+        {
+          "name": "Alan Ritchson",
+          "img": "https://image.tmdb.org/t/p/w185/92YNEEpCyugkTzPprJwZpvVtvuK.jpg"
+        },
+        {
+          "name": "Arnold Schwarzenegger",
+          "img": "https://image.tmdb.org/t/p/w185/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+        },
+        {
+          "name": "Awkwafina",
+          "img": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+        },
+        {
+          "name": "Michael Cyril Creighton",
+          "img": "https://image.tmdb.org/t/p/w185/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg"
+        },
+        {
+          "name": "Liza Koshy",
+          "img": "https://image.tmdb.org/t/p/w185/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg"
+        },
+        {
+          "name": "Kyle Mooney",
+          "img": "https://image.tmdb.org/t/p/w185/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg"
+        },
+        {
+          "name": "Berkeley James",
+          "img": "https://image.tmdb.org/t/p/w185/9zbstt5C8lEMq148SutkTunxCDn.jpg"
+        },
+        {
+          "name": "Jesmille Darbouze",
+          "img": "https://image.tmdb.org/t/p/w185/aGcliJHApiHwYkAH2pDTrwYldqE.jpg"
+        },
+        {
+          "name": "Jane Krakowski",
+          "img": "https://image.tmdb.org/t/p/w185/hT9IGSgsE8VoWllOTtxR9JAoiK.jpg"
+        },
+        {
+          "name": "Ken Jeong",
+          "img": "https://image.tmdb.org/t/p/w185/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1809742",
+      "title": "KISS: End of The Road - The Documentary",
+      "type": "movie",
+      "category": "Music",
+      "categories": [
+        "Music",
+        "Documentary"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1809742",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=JC53jXdiaAo",
+      "year": "2026",
+      "rating": "6.5",
+      "poster": "https://image.tmdb.org/t/p/w500/p6BETiQ7u8N9pAoPtKF8e7Pum58.jpg",
+      "story": "The final chapter of KISSTORY. Go all-access backstage on the farewell tour, from the triumphs to the disasters, health scares and cancellations.",
+      "cast": [
+        {
+          "name": "Paul Stanley",
+          "img": "https://image.tmdb.org/t/p/w185/tcPAc5YiW5yjzlfqs8zwohAMaIp.jpg"
+        },
+        {
+          "name": "Gene Simmons",
+          "img": "https://image.tmdb.org/t/p/w185/c1t3QgTO4XTDZZG5Ndjxjt8Jt0a.jpg"
+        },
+        {
+          "name": "Tommy Thayer",
+          "img": "https://image.tmdb.org/t/p/w185/xxfABtcdwHnEtYTjG0Oax5BGlxa.jpg"
+        },
+        {
+          "name": "Eric Singer",
+          "img": "https://image.tmdb.org/t/p/w185/qYpCrJqkfI4cLxOg9MzHstPSlK2.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1084244",
+      "title": "Toy Story 5",
+      "type": "movie",
+      "category": "Animation",
+      "categories": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1084244",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=QftAW9TTmuQ",
+      "year": "2026",
+      "rating": "8.2",
+      "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "story": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+      "cast": [
+        {
+          "name": "Joan Cusack",
+          "img": "https://image.tmdb.org/t/p/w185/59UIeHZFYrKyP20lXqijtfTXglO.jpg"
+        },
+        {
+          "name": "Tom Hanks",
+          "img": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+        },
+        {
+          "name": "Tim Allen",
+          "img": "https://image.tmdb.org/t/p/w185/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
+        },
+        {
+          "name": "Conan O'Brien",
+          "img": "https://image.tmdb.org/t/p/w185/deRbViPut0t80miscBpP2DhBJU5.jpg"
+        },
+        {
+          "name": "Scarlett Spears",
+          "img": "https://image.tmdb.org/t/p/w185/h0loJ4v3wbUfUA6dxUYv7B6fET1.jpg"
+        },
+        {
+          "name": "Greta Lee",
+          "img": "https://image.tmdb.org/t/p/w185/6SydTis4XUcovlwIGskT59JowLX.jpg"
+        },
+        {
+          "name": "Shelby Rabara",
+          "img": "https://image.tmdb.org/t/p/w185/ouMiEKlhCj2LFKEQtI6fGRMDemF.jpg"
+        },
+        {
+          "name": "Mykal-Michelle Harris",
+          "img": "https://image.tmdb.org/t/p/w185/4TvVJYo8gEks8cegfNoZogXJgp2.jpg"
+        },
+        {
+          "name": "Craig Robinson",
+          "img": "https://image.tmdb.org/t/p/w185/mTyTrOWUSOBJMOlDpnd4OYx7FlJ.jpg"
+        },
+        {
+          "name": "Jay Hernandez",
+          "img": "https://image.tmdb.org/t/p/w185/86mlhxglLYYCac1CWWj4s9uR9U9.jpg"
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1483525",
+      "title": "Possible Love",
+      "type": "movie",
+      "category": "Drama",
+      "categories": [
+        "Drama"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1483525",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=zd3qXH9qN70",
+      "year": "2026",
+      "rating": "7.3",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "story": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
+      "cast": [
+        {
+          "name": "Jeon Do-yeon",
+          "img": "https://image.tmdb.org/t/p/w185/ev2tT7ZbReE06rZy7SX0Mv8evZ7.jpg"
+        },
+        {
+          "name": "Sul Kyung-gu",
+          "img": "https://image.tmdb.org/t/p/w185/teD7AMzfNl4qhQO2b6MAWwLtPVn.jpg"
+        },
+        {
+          "name": "Zo In-sung",
+          "img": "https://image.tmdb.org/t/p/w185/69gbyFI0ET0l0dyjKChlx1Zx269.jpg"
+        },
+        {
+          "name": "Cho Yeo-jeong",
+          "img": "https://image.tmdb.org/t/p/w185/5MgWM8pkUiYkj9MEaEpO0Ir1FD9.jpg"
+        },
+        {
+          "name": "Jo Yuri",
+          "img": "https://image.tmdb.org/t/p/w185/4GwoDQFPwpaKldOTpGrIJUzBa9h.jpg"
+        },
+        {
+          "name": "Choi Min",
+          "img": "https://image.tmdb.org/t/p/w185/TA1EHHc2ClLATVZbpxrgY29hCE.jpg"
+        },
+        {
+          "name": "Jeong Seop",
+          "img": "https://image.tmdb.org/t/p/w185/vMbZObKiMc2am3OOFWAlxlPHnpn.jpg"
+        },
+        {
+          "name": "Kang Chang-gwon",
+          "img": ""
+        },
+        {
+          "name": "Jeon Woon-jong",
+          "img": "https://image.tmdb.org/t/p/w185/3Ex4iON29UAHgy0BCTS2NukxAnl.jpg"
+        },
+        {
+          "name": "Lee Ju-hwan",
+          "img": ""
+        }
+      ],
+      "top10": null
+    },
+    {
+      "id": "1884240",
+      "title": "Doomsday Avengers",
+      "type": "movie",
+      "category": "Action",
+      "categories": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1884240",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=BGKY_HvDdpI",
+      "year": "2026",
+      "rating": "",
+      "poster": "https://image.tmdb.org/t/p/w500/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+      "story": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history.",
+      "cast": [
+        {
+          "name": "Eli Cottle",
+          "img": "https://image.tmdb.org/t/p/w185/1HxeyBJIituXkvTbfdj4r0pXzh3.jpg"
+        },
+        {
+          "name": "Sydney Culbertson",
+          "img": "https://image.tmdb.org/t/p/w185/l2f4zmHHP5W8cJ1PzQ6OgvUJSX9.jpg"
+        },
+        {
+          "name": "Olivia Garcia",
+          "img": ""
+        },
+        {
+          "name": "Ned E. Jackson",
+          "img": ""
+        },
+        {
+          "name": "JC Perez",
+          "img": ""
+        },
+        {
+          "name": "Narisa Suzuki",
+          "img": "https://image.tmdb.org/t/p/w185/fQOAW47Kn7KzG6IDH9DIHrMzrNz.jpg"
+        },
+        {
+          "name": "Katya Timokhina",
+          "img": ""
+        },
+        {
+          "name": "John Wells",
+          "img": "https://image.tmdb.org/t/p/w185/udDheh1OOGggBFQm56N5QSdrc6q.jpg"
+        }
+      ],
+      "top10": null
+    },
     {
       "id": "1153576",
       "title": "Street Fighter",
@@ -2240,7 +3332,7 @@
         "Adventure"
       ],
       "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/940009",
+      "link": "https://vixsrc.to/movie/1170608",
       "subtitle": "",
       "subtitles": {},
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
@@ -2294,5 +3386,6 @@
     }
   ],
   "feedbacks": [],
-  "movieRequests": []
+  "movieRequests": [],
+  "aboutMe": "App Developer - Zan Zirmiwrz"
 }
