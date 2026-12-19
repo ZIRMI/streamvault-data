@@ -29,10 +29,11 @@
       "expires": null
     },
     {
-      "user": "Testing",
-      "pass": "Testing123",
+      "user": "Zanikah",
+      "pass": "082122",
       "role": "sub",
-      "expires": 1797799908068
+      "expires": 1829185040437,
+      "maxDevices": 5
     }
   ],
   "movies": [],
