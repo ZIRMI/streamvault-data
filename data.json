@@ -116,5 +116,6 @@
   "defaultMaxDevices": 2,
   "deviceApiUrl": "https://svp-api.firstnlastf.workers.dev",
   "ownerWa": "",
-  "movieRequests": []
+  "movieRequests": [],
+  "trailerAutoplay": false
 }
