@@ -1,5 +1,9 @@
 {
   "adultPin": "1818",
+  "trailerAutoplay": false,
+  "ownerWa": "",
+  "defaultMaxDevices": 2,
+  "deviceApiUrl": "https://svp-api.firstnlastf.workers.dev",
   "tmdbKey": "7fa3199c6795f6aef6bc70e650d3f5d0",
   "syncUrl": "https://raw.githubusercontent.com/ZIRMI/streamvault-data/refs/heads/main/data.json",
   "proxyUrl": "",
@@ -36,6 +40,17 @@
       "maxDevices": 5
     }
   ],
+  "deviceLocks": {
+    "Testing": [
+      {
+        "id": "dev_soof0l8m_mxtljwzz",
+        "label": "Phone",
+        "addedAt": 1797645266708,
+        "lastSeen": 1797645266708
+      }
+    ],
+    "Zanikah": []
+  },
   "movies": [
     {
       "id": "1003596",
@@ -102,20 +117,5 @@
     }
   ],
   "feedbacks": [],
-  "deviceLocks": {
-    "Testing": [
-      {
-        "id": "dev_soof0l8m_mxtljwzz",
-        "label": "Phone",
-        "addedAt": 1797645266708,
-        "lastSeen": 1797645266708
-      }
-    ],
-    "Zanikah": []
-  },
-  "defaultMaxDevices": 2,
-  "deviceApiUrl": "https://svp-api.firstnlastf.workers.dev",
-  "ownerWa": "",
-  "movieRequests": [],
-  "trailerAutoplay": false
+  "movieRequests": []
 }
