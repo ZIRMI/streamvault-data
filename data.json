@@ -37,8 +37,8 @@
       "user": "Zanikah",
       "pass": "082122",
       "role": "sub",
-      "expires": 1829185040437,
-      "maxDevices": 5
+      "expires": 1829366397226,
+      "maxDevices": 3
     }
   ],
   "deviceLocks": {
