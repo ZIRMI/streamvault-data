@@ -46,6 +46,13 @@
       "role": "sub",
       "expires": 1798708320140,
       "maxDevices": 1
+    },
+    {
+      "user": "Shasha",
+      "pass": "Elysha1",
+      "role": "sub",
+      "expires": 1798758296180,
+      "maxDevices": 2
     }
   ],
   "deviceLocks": {
