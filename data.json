@@ -39,6 +39,13 @@
       "role": "sub",
       "expires": 1829366397226,
       "maxDevices": 3
+    },
+    {
+      "user": "Ipin",
+      "pass": "Astronet",
+      "role": "sub",
+      "expires": 1798708320140,
+      "maxDevices": 1
     }
   ],
   "deviceLocks": {
@@ -50,7 +57,20 @@
         "lastSeen": 1797645266708
       }
     ],
-    "Zanikah": []
+    "Zanikah": [
+      {
+        "id": "dev_f1n7ojy9_mxwt8h9k",
+        "label": "Phone",
+        "addedAt": 1797831097885,
+        "lastSeen": 1797840555333
+      },
+      {
+        "id": "dev_xa4d480d_mxx0zdzk",
+        "label": "Phone",
+        "addedAt": 1797842462449,
+        "lastSeen": 1797842538311
+      }
+    ]
   },
   "movies": [
     {
