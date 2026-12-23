@@ -53,13 +53,6 @@
       "role": "sub",
       "expires": 1798758296180,
       "maxDevices": 2
-    },
-    {
-      "user": "Zul",
-      "pass": "Zulmatrep1",
-      "role": "sub",
-      "expires": 1800584337994,
-      "maxDevices": 2
     }
   ],
   "deviceLocks": {
