@@ -41,13 +41,6 @@
       "maxDevices": 3
     },
     {
-      "user": "Ipin",
-      "pass": "Astronet",
-      "role": "sub",
-      "expires": 1798708320140,
-      "maxDevices": 1
-    },
-    {
       "user": "Shasha",
       "pass": "Elysha1",
       "role": "sub",
@@ -64,15 +57,15 @@
         "lastSeen": 1797645266708
       }
     ],
-    "Zanikah": [],
-    "Ipin": [
+    "Zanikah": [
       {
-        "id": "dev_e5u09y4v_mxx2epda",
+        "id": "dev_ad5wt647_my06j4gt",
         "label": "Phone",
-        "addedAt": 1797844856652,
-        "lastSeen": 1797845472372
+        "addedAt": 1798033181297,
+        "lastSeen": 1798033620307
       }
-    ]
+    ],
+    "Ipin": []
   },
   "movies": [
     {
