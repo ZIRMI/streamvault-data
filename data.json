@@ -44,7 +44,7 @@
       "user": "Shasha",
       "pass": "Elysha1",
       "role": "sub",
-      "expires": 1798758296180,
+      "expires": 1829862296180,
       "maxDevices": 2
     }
   ],
@@ -65,7 +65,15 @@
         "lastSeen": 1798033620307
       }
     ],
-    "Ipin": []
+    "Ipin": [],
+    "Shasha": [
+      {
+        "id": "dev_tiky5hni_my1cihjy",
+        "label": "Phone",
+        "addedAt": 1798103694932,
+        "lastSeen": 1798104119687
+      }
+    ]
   },
   "movies": [
     {
@@ -293,7 +301,7 @@
           "img": "https://image.tmdb.org/t/p/w185/rxyx8OFgShe0Kolptm5LpbsOUJj.jpg"
         }
       ],
-      "top10": 5
+      "top10": 3
     },
     {
       "id": "1284046",
@@ -726,68 +734,6 @@
         {
           "name": "Sarah Luby",
           "img": "https://image.tmdb.org/t/p/w185/AtrHWSVfZsgkugqsqgUZ34Skzsb.jpg"
-        }
-      ],
-      "top10": null
-    },
-    {
-      "id": "1585239",
-      "title": "Club Kid",
-      "type": "movie",
-      "category": "Comedy",
-      "categories": [
-        "Comedy",
-        "Drama"
-      ],
-      "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1585239",
-      "subtitle": "",
-      "subtitles": {},
-      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
-      "year": "2026",
-      "rating": "8.0",
-      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "story": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "cast": [
-        {
-          "name": "Jordan Firstman",
-          "img": "https://image.tmdb.org/t/p/w185/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
-        },
-        {
-          "name": "Reggie Absolom",
-          "img": "https://image.tmdb.org/t/p/w185/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg"
-        },
-        {
-          "name": "Cara Delevingne",
-          "img": "https://image.tmdb.org/t/p/w185/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
-        },
-        {
-          "name": "Diego Calva",
-          "img": "https://image.tmdb.org/t/p/w185/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
-        },
-        {
-          "name": "Kirby Howell-Baptiste",
-          "img": "https://image.tmdb.org/t/p/w185/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
-        },
-        {
-          "name": "Colleen Camp",
-          "img": "https://image.tmdb.org/t/p/w185/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
-        },
-        {
-          "name": "Vicki Pepperdine",
-          "img": "https://image.tmdb.org/t/p/w185/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
-        },
-        {
-          "name": "Nigil Whyte",
-          "img": "https://image.tmdb.org/t/p/w185/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
-        },
-        {
-          "name": "Eldar Isgandarov",
-          "img": "https://image.tmdb.org/t/p/w185/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
-        },
-        {
-          "name": "Saturn Risin9",
-          "img": "https://image.tmdb.org/t/p/w185/dN8FoFvDRwLBMYOog2n4jdtperV.jpg"
         }
       ],
       "top10": null
@@ -3870,69 +3816,6 @@
       "top10": null
     },
     {
-      "id": "1260649",
-      "title": "Jumanji: Open World",
-      "type": "movie",
-      "category": "Adventure",
-      "categories": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1260649",
-      "subtitle": "",
-      "subtitles": {},
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-      "year": "2026",
-      "rating": "8.0",
-      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "story": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "cast": [
-        {
-          "name": "Dwayne Johnson",
-          "img": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-        },
-        {
-          "name": "Kevin Hart",
-          "img": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-        },
-        {
-          "name": "Jack Black",
-          "img": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-        },
-        {
-          "name": "Karen Gillan",
-          "img": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
-        },
-        {
-          "name": "Alex Wolff",
-          "img": "https://image.tmdb.org/t/p/w185/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-        },
-        {
-          "name": "Morgan Turner",
-          "img": "https://image.tmdb.org/t/p/w185/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
-        },
-        {
-          "name": "Madison Iseman",
-          "img": "https://image.tmdb.org/t/p/w185/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
-        },
-        {
-          "name": "Ser'Darius Blain",
-          "img": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
-        },
-        {
-          "name": "Brittany O'Grady",
-          "img": "https://image.tmdb.org/t/p/w185/bNuz4XvSbvYw229j9gkO24qzsQm.jpg"
-        },
-        {
-          "name": "Burn Gorman",
-          "img": "https://image.tmdb.org/t/p/w185/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg"
-        }
-      ],
-      "top10": null
-    },
-    {
       "id": "1437511",
       "title": "How to Rob a Bank",
       "type": "movie",
@@ -5173,7 +5056,7 @@
           "img": "https://image.tmdb.org/t/p/w185/6sfg9VpLXzJpMFrPVsrnvCWRzW8.jpg"
         }
       ],
-      "top10": 10
+      "top10": null
     },
     {
       "id": "1286656",
@@ -5298,7 +5181,7 @@
           "img": "https://image.tmdb.org/t/p/w185/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
         }
       ],
-      "top10": 4
+      "top10": 5
     },
     {
       "id": "940009",
@@ -5362,7 +5245,7 @@
           "img": "https://image.tmdb.org/t/p/w185/uk7cGqV5MYnbXmR6KDpN8iJ3O1x.jpg"
         }
       ],
-      "top10": 3
+      "top10": 4
     },
     {
       "id": "1003596",
