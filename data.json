@@ -46,6 +46,13 @@
       "role": "sub",
       "expires": 1829862296180,
       "maxDevices": 2
+    },
+    {
+      "user": "Liza",
+      "pass": "Liza57",
+      "role": "sub",
+      "expires": 1834393351148,
+      "maxDevices": 3
     }
   ],
   "deviceLocks": {
