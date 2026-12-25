@@ -101,9 +101,82 @@
         "addedAt": 1798105594479,
         "lastSeen": 1798125083165
       }
+    ],
+    "Fifa": [
+      {
+        "id": "dev_6lne4w3w_my36vrw2",
+        "label": "Phone",
+        "addedAt": 1798215168856,
+        "lastSeen": 1798215986632
+      }
     ]
   },
   "movies": [
+    {
+      "id": "1579433",
+      "title": "Mission: Cross 2",
+      "type": "movie",
+      "category": "Action",
+      "categories": [
+        "Action",
+        "Comedy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/1579433",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
+      "year": "2026",
+      "rating": "7.3",
+      "ratingClass": "NC16",
+      "poster": "https://image.tmdb.org/t/p/w500/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "story": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "cast": [
+        {
+          "name": "Hwang Jung-min",
+          "img": "https://image.tmdb.org/t/p/w185/hKF1uh0iEfuZlBE79CXPw415qyn.jpg"
+        },
+        {
+          "name": "Yum Jung-ah",
+          "img": "https://image.tmdb.org/t/p/w185/5qIkgP0VcfF0YhO3bixzBtA1jH2.jpg"
+        },
+        {
+          "name": "Jeong Man-sik",
+          "img": "https://image.tmdb.org/t/p/w185/uW7hAs6t6ucVNpTBE5skFVHCoqx.jpg"
+        },
+        {
+          "name": "Yoon Kyung-ho",
+          "img": "https://image.tmdb.org/t/p/w185/217cVZqyvJypi4OR1uvxoaJxvLm.jpg"
+        },
+        {
+          "name": "Im Sung-jae",
+          "img": "https://image.tmdb.org/t/p/w185/ncRZs8msrPP3oS8KbZsvsXeq4VJ.jpg"
+        },
+        {
+          "name": "Cha In-pyo",
+          "img": "https://image.tmdb.org/t/p/w185/6jEKHfZLxB0KWur27iDZ7O1TQVK.jpg"
+        },
+        {
+          "name": "Kim Guk-hee",
+          "img": "https://image.tmdb.org/t/p/w185/vbcRnt6e81ZG2Hrqb10my8jK5jq.jpg"
+        },
+        {
+          "name": "Cha Rae-hyung",
+          "img": "https://image.tmdb.org/t/p/w185/bqChXxA6gkjhkxoZ5qxU8fbwas9.jpg"
+        },
+        {
+          "name": "Lee Ho-cheol",
+          "img": "https://image.tmdb.org/t/p/w185/2PGPILdi22UagXQVEhzEZWTwqze.jpg"
+        },
+        {
+          "name": "Jun Hyo-seong",
+          "img": "https://image.tmdb.org/t/p/w185/f9s0y70NyRLxhzfqA46hREqBfVX.jpg"
+        }
+      ],
+      "top10": 9,
+      "updatedAt": 1798216235904
+    },
     {
       "id": "950028",
       "title": "The Invite",
@@ -1475,7 +1548,7 @@
       "subtitles": {},
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
       "year": "2026",
-      "rating": "",
+      "rating": "6.4",
       "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "story": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "cast": [
@@ -1520,7 +1593,9 @@
           "img": "https://image.tmdb.org/t/p/w185/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
         }
       ],
-      "top10": null
+      "top10": null,
+      "status": "coming_soon",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
     },
     {
       "id": "936075",
@@ -3778,7 +3853,9 @@
           "img": "https://image.tmdb.org/t/p/w185/2537mu5XWRc5zwnpFNVQ4Nm1UWz.jpg"
         }
       ],
-      "top10": null
+      "top10": null,
+      "status": "coming_soon",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg"
     },
     {
       "id": "1248832",
@@ -4020,7 +4097,9 @@
           "img": "https://image.tmdb.org/t/p/w185/tceyJGjj2jzDFiCHxcyJ7DBEeK8.jpg"
         }
       ],
-      "top10": null
+      "top10": null,
+      "status": "coming_soon",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg"
     },
     {
       "id": "1228834",
@@ -4518,7 +4597,9 @@
           "img": "https://image.tmdb.org/t/p/w185/3hTwn7Maktr6ONq1VvfqyRacjiv.jpg"
         }
       ],
-      "top10": null
+      "top10": null,
+      "status": "coming_soon",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg"
     },
     {
       "id": "1458099",
@@ -4709,7 +4790,9 @@
           "img": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
         }
       ],
-      "top10": 8
+      "top10": 8,
+      "status": "coming_soon",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
     },
     {
       "id": "1400940",
@@ -5273,7 +5356,9 @@
           "img": "https://image.tmdb.org/t/p/w185/uk7cGqV5MYnbXmR6KDpN8iJ3O1x.jpg"
         }
       ],
-      "top10": 4
+      "top10": 4,
+      "status": "coming_soon",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
     },
     {
       "id": "1003596",
@@ -5404,75 +5489,185 @@
       "id": "75233",
       "title": "Oslo, August 31st",
       "type": "movie",
-      "category": "Movies",
+      "category": "Drama",
       "categories": [
-        "Movies"
+        "Drama"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/75233",
       "subtitle": "",
       "subtitles": {},
-      "trailer": "",
+      "trailer": "https://www.youtube.com/watch?v=SWI22UymfeY",
       "year": "2011",
-      "rating": "",
+      "rating": "7.5",
       "poster": "https://image.tmdb.org/t/p/w500/a9WUrw5Dkl8mumi2YlOlpt2f5Dc.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1gLqb2IjIer0xYTT5GhLzi7CtjC.jpg",
+      "story": "A recovering drug addict is granted a day’s leave from rehab and returns to Oslo, where he reconnects with friends, faces the weight of his past, and struggles with uncertainty about his future. Over the course of one day, he drifts through encounters that reflect his longing for connection and his deep sense of alienation.",
+      "cast": [
+        {
+          "name": "Anders Danielsen Lie",
+          "img": "https://image.tmdb.org/t/p/w185/7qdJdzFFXhoSVvBCi53ryF1wkCn.jpg"
+        },
+        {
+          "name": "Malin Crépin",
+          "img": "https://image.tmdb.org/t/p/w185/fVSMMwh9Au3zZwTxhGzpDAjFM9z.jpg"
+        },
+        {
+          "name": "Hans Olav Brenner",
+          "img": "https://image.tmdb.org/t/p/w185/b1KniLUbYuys1U7CXMpIYSrOhXI.jpg"
+        },
+        {
+          "name": "Ingrid Olava",
+          "img": "https://image.tmdb.org/t/p/w185/1gc2GnFjHiS3JuE1TrHU9ApXRiT.jpg"
+        },
+        {
+          "name": "Tone Beate Mostraum",
+          "img": "https://image.tmdb.org/t/p/w185/qyKv0c5c2oHugPB7ljTIOvw5VSe.jpg"
+        },
+        {
+          "name": "Øystein Røger",
+          "img": "https://image.tmdb.org/t/p/w185/eT5vB7tFecsem4JZLRmrvHtZkGu.jpg"
+        },
+        {
+          "name": "Aksel Thanke",
+          "img": ""
+        },
+        {
+          "name": "Kjærsti Odden Skjeldal",
+          "img": "https://image.tmdb.org/t/p/w185/mOok6slHDwxKykcdrdvqHQgW3NG.jpg"
+        },
+        {
+          "name": "Renate Reinsve",
+          "img": "https://image.tmdb.org/t/p/w185/q0ljTd4fyFSJKxPgmcrKtdg3HKo.jpg"
+        },
+        {
+          "name": "Anders Borchgrevink",
+          "img": "https://image.tmdb.org/t/p/w185/vLrjlTDHkFQNFQQtWSqncCcRzuj.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "81401",
       "title": "The Turin Horse",
       "type": "movie",
-      "category": "Movies",
+      "category": "Drama",
       "categories": [
-        "Movies"
+        "Drama"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/81401",
       "subtitle": "",
       "subtitles": {},
-      "trailer": "",
+      "trailer": "https://www.youtube.com/watch?v=KYBCNTzQ31c",
       "year": "2011",
-      "rating": "",
+      "rating": "7.6",
       "poster": "https://image.tmdb.org/t/p/w500/2kSElneXSKmMsGL55k0CbPGqLbu.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eMgNa5dbU34qyF0KA9DMA4TrEzn.jpg",
+      "story": "A look at the monotonous daily struggle of a father and daughter in a windswept, desolate landscape. Over six days, their routine of eating boiled potatoes and tending a failing horse crumbles, symbolizing a slow descent into darkness, emptiness, and the end of existence.",
+      "cast": [
+        {
+          "name": "János Derzsi",
+          "img": "https://image.tmdb.org/t/p/w185/8ER5TWn3Wm0UYiwuXEVTcUZaHD1.jpg"
+        },
+        {
+          "name": "Erika Bók",
+          "img": ""
+        },
+        {
+          "name": "Mihály Kormos",
+          "img": "https://image.tmdb.org/t/p/w185/pu1nv97NSAj6AyQnXLyKaQMU9Cg.jpg"
+        },
+        {
+          "name": "Lajos Kovács",
+          "img": "https://image.tmdb.org/t/p/w185/ahjAaQt6xqsMuNT4UVXFyngTHEx.jpg"
+        },
+        {
+          "name": "Mihály Ráday",
+          "img": "https://image.tmdb.org/t/p/w185/2Qq89oivGj9rZYra2B0XWVqVw9I.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "29264",
       "title": "The Exterminating Angel",
       "type": "movie",
-      "category": "Movies",
+      "category": "Comedy",
       "categories": [
-        "Movies"
+        "Comedy",
+        "Drama",
+        "Fantasy"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/29264",
       "subtitle": "",
       "subtitles": {},
-      "trailer": "",
+      "trailer": "https://www.youtube.com/watch?v=59wYabRQpm8",
       "year": "1962",
-      "rating": "",
+      "rating": "7.9",
       "poster": "https://image.tmdb.org/t/p/w500/qqZXHvBFxUpo8Pfbyvgh4SYMiWm.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wJ4HyVZsbZRWH7BS3bLZsvO31rZ.jpg",
+      "story": "After a lavish dinner party, the guests find themselves unable to depart... and, over the next few days, all of their elaborate societal pretenses and façades deteriorate as they are reduced to living like animals.",
+      "cast": [
+        {
+          "name": "Silvia Pinal",
+          "img": "https://image.tmdb.org/t/p/w185/1qa21MhlZ7vKCAjyrsfrS9hxniP.jpg"
+        },
+        {
+          "name": "Jacqueline Andere",
+          "img": "https://image.tmdb.org/t/p/w185/9WWtC23PaEs3e5DZGwtk8OPwXOu.jpg"
+        },
+        {
+          "name": "Claudio Brook",
+          "img": "https://image.tmdb.org/t/p/w185/k0WhSM75jPNlflgvAd928npRfAi.jpg"
+        },
+        {
+          "name": "Enrique Rambal",
+          "img": "https://image.tmdb.org/t/p/w185/ePxcoXHeUdv1Wc8v6jBpN0bKNhc.jpg"
+        },
+        {
+          "name": "José Baviera",
+          "img": ""
+        },
+        {
+          "name": "Augusto Benedico",
+          "img": "https://image.tmdb.org/t/p/w185/uZfaMjOIwq2kQe4vFA0tDWB9sSV.jpg"
+        },
+        {
+          "name": "Luis Beristáin",
+          "img": "https://image.tmdb.org/t/p/w185/eQfgK5zLHfcXC7JdsgY2rqhIDNg.jpg"
+        },
+        {
+          "name": "Antonio Bravo",
+          "img": "https://image.tmdb.org/t/p/w185/az9wXfXVuACW972ZNLUR0sNALIE.jpg"
+        },
+        {
+          "name": "César del Campo",
+          "img": "https://image.tmdb.org/t/p/w185/eR7kRJZoUp4zDl7PSZAfywBh6v5.jpg"
+        },
+        {
+          "name": "Bertha Moss",
+          "img": "https://image.tmdb.org/t/p/w185/7ZpDFfyuJWJ0zEdjZZa9dhvxuvL.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "40982",
       "title": "Pizza Connection",
       "type": "movie",
-      "category": "Movies",
+      "category": "Action",
       "categories": [
-        "Movies"
+        "Action",
+        "Crime",
+        "Drama"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/40982",
@@ -5480,43 +5675,130 @@
       "subtitles": {},
       "trailer": "",
       "year": "1985",
-      "rating": "",
+      "rating": "5.7",
       "poster": "https://image.tmdb.org/t/p/w500/cAVR6NTEVoX2njwALl9eC8XhHTf.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tTnGXtbrMO4Z8XzYuB35SorR0On.jpg",
+      "story": "An Italian-American pizzeria manager returns to Sicily to assassinate a judge, enlisting his honest younger brother for help. As the brother's morals clash with the task, the only way to save him is through a sacrifice that appeases the mafia.",
+      "cast": [
+        {
+          "name": "Michele Placido",
+          "img": "https://image.tmdb.org/t/p/w185/vXDSKdLcTcXFebUEgR61djSzXBQ.jpg"
+        },
+        {
+          "name": "Mark Chase",
+          "img": ""
+        },
+        {
+          "name": "Simona Cavallari",
+          "img": "https://image.tmdb.org/t/p/w185/4IY07uM5CYWc99CwzpvYcYoEIeF.jpg"
+        },
+        {
+          "name": "Massimo De Francovich",
+          "img": "https://image.tmdb.org/t/p/w185/i1JrRY1i8ximu0ukZ7wJOeT6jqu.jpg"
+        },
+        {
+          "name": "Renato Mori",
+          "img": "https://image.tmdb.org/t/p/w185/za4o8xWBLxvqL9FsyvMJ8KzRHqq.jpg"
+        },
+        {
+          "name": "Domenico Gennaro",
+          "img": "https://image.tmdb.org/t/p/w185/hK7dPs1O1FnuPndLafjAwpB7w7L.jpg"
+        },
+        {
+          "name": "Adriana Russo",
+          "img": "https://image.tmdb.org/t/p/w185/nfruEzhlAfaoo08foPyiFOrH6M9.jpg"
+        },
+        {
+          "name": "Francesco Sciacca",
+          "img": "https://image.tmdb.org/t/p/w185/swNTuzTWqf2k6ZDO3yH40KhEl2F.jpg"
+        },
+        {
+          "name": "Tony Sperandeo",
+          "img": "https://image.tmdb.org/t/p/w185/ccBTr3bbio0IHVLVn6NYLJWRyZw.jpg"
+        },
+        {
+          "name": "Marcello Perracchio",
+          "img": "https://image.tmdb.org/t/p/w185/naXWq39dzneJaqTb0jaRew2ByHy.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1692422",
       "title": "Rain Catcher",
       "type": "movie",
-      "category": "Movies",
+      "category": "Drama",
       "categories": [
-        "Movies"
+        "Drama",
+        "Thriller",
+        "Mystery"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1692422",
       "subtitle": "",
       "subtitles": {},
-      "trailer": "",
+      "trailer": "https://www.youtube.com/watch?v=P4A9U-Tejc4",
       "year": "2026",
-      "rating": "",
+      "rating": "7.2",
       "poster": "https://image.tmdb.org/t/p/w500/tgSweRSqm6TP9cLgiacT8UHtiOz.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg",
+      "story": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
+      "cast": [
+        {
+          "name": "Dudley O'Shaughnessy",
+          "img": "https://image.tmdb.org/t/p/w185/xpKOSP2t7tNg2r3B65nOJNF0Naj.jpg"
+        },
+        {
+          "name": "Jessie Mei Li",
+          "img": "https://image.tmdb.org/t/p/w185/3OREEt5tcqkVNMuaino7qA6hSWG.jpg"
+        },
+        {
+          "name": "Lorenzo Richelmy",
+          "img": "https://image.tmdb.org/t/p/w185/mwyi149Lwnt7KxubmPFohLqYXZf.jpg"
+        },
+        {
+          "name": "Youssef Kerkour",
+          "img": "https://image.tmdb.org/t/p/w185/yspOPFMRWPzImc1gvO6FRtiBw6U.jpg"
+        },
+        {
+          "name": "Kate Dickie",
+          "img": "https://image.tmdb.org/t/p/w185/mlFYUmZycpRa7TGgDTfP0xanE1Q.jpg"
+        },
+        {
+          "name": "Iris Law",
+          "img": "https://image.tmdb.org/t/p/w185/qc31IncEpG5W1BdfTrcH8lO29Bp.jpg"
+        },
+        {
+          "name": "Anna Wilson-Jones",
+          "img": "https://image.tmdb.org/t/p/w185/g4tZz5gjqadHMWdnt0t52ZhaAjl.jpg"
+        },
+        {
+          "name": "Karl Collins",
+          "img": "https://image.tmdb.org/t/p/w185/xmKa1IZN5H4TUflTsUZzIAdApMp.jpg"
+        },
+        {
+          "name": "Mandana Jones",
+          "img": ""
+        },
+        {
+          "name": "Richard Pepper",
+          "img": "https://image.tmdb.org/t/p/w185/sYYxriSIskzlajp6BBmoEXaPnRp.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1773275",
       "title": "Noelle Nomads",
       "type": "movie",
-      "category": "Movies",
+      "category": "Romance",
       "categories": [
-        "Movies"
+        "Romance",
+        "TV Movie"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1773275",
@@ -5524,21 +5806,65 @@
       "subtitles": {},
       "trailer": "",
       "year": "2026",
-      "rating": "",
+      "rating": "7.4",
       "poster": "https://image.tmdb.org/t/p/w500/v4fqMKihifRi2u428Thqotjjbj3.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/e2oBHpQyjFqLzu2R5R85aUokigg.jpg",
+      "story": "Stranded at a remote campground with his daughter, an uptight physician falls for a free-spirited woman who teaches him to embrace a simpler life.",
+      "cast": [
+        {
+          "name": "Benjamin Ayres",
+          "img": "https://image.tmdb.org/t/p/w185/4VU8As8tHzrmiqF5GYHQuPovd6o.jpg"
+        },
+        {
+          "name": "Torrey DeVitto",
+          "img": "https://image.tmdb.org/t/p/w185/mLRBWh6j0Jmgles7PLdEW3N63Ne.jpg"
+        },
+        {
+          "name": "Kaelyn Yoon-MacRae",
+          "img": "https://image.tmdb.org/t/p/w185/vpAARgkd2wXk614wU7xA5cAYaa7.jpg"
+        },
+        {
+          "name": "Holland Roden",
+          "img": "https://image.tmdb.org/t/p/w185/vHSmS9ZXAeKutvURNx2Fd7jOEL.jpg"
+        },
+        {
+          "name": "Darla Biccum",
+          "img": "https://image.tmdb.org/t/p/w185/b9EPAr2lh19RmzvlUm7RNxv03eK.jpg"
+        },
+        {
+          "name": "Omar Khan",
+          "img": "https://image.tmdb.org/t/p/w185/yt6EBxXdfUKmrehu6OhYI3NPFmc.jpg"
+        },
+        {
+          "name": "David MacInnis",
+          "img": "https://image.tmdb.org/t/p/w185/sIqdonn5NvUvJoWQbTWO7NDCgE3.jpg"
+        },
+        {
+          "name": "Alek Toledo-Cisak",
+          "img": "https://image.tmdb.org/t/p/w185/z1jS7b9AFL1fH1Pbh88kiYOYRbQ.jpg"
+        },
+        {
+          "name": "Trevor Aikman",
+          "img": ""
+        },
+        {
+          "name": "Daryl Dorge",
+          "img": "https://image.tmdb.org/t/p/w185/yqTaGMt0rJmmnkV15bnJmGn2maQ.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1702318",
       "title": "A Very Evergreen Christmas",
       "type": "movie",
-      "category": "Movies",
+      "category": "TV Movie",
       "categories": [
-        "Movies"
+        "TV Movie",
+        "Comedy",
+        "Romance"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1702318",
@@ -5546,21 +5872,63 @@
       "subtitles": {},
       "trailer": "",
       "year": "2026",
-      "rating": "",
+      "rating": "6.0",
       "poster": "https://image.tmdb.org/t/p/w500/zz3CDYZXXnKiBaG2mlLhcW6API1.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/98nBffp8lvUO00IiopxrJJ2MUz0.jpg",
+      "story": "Abby inherits her aunt's tree farm under the condition she spends two weeks working there. With the help from Ethan, the farm's longtime caretaker and Abby's best childhood friend, Abby learns that the farm is much more than just a place.",
+      "cast": [
+        {
+          "name": "Katie Leclerc",
+          "img": "https://image.tmdb.org/t/p/w185/7OGbo7V1gw9i43ALLeva9SHdJqL.jpg"
+        },
+        {
+          "name": "Jeremy Guilbaut",
+          "img": "https://image.tmdb.org/t/p/w185/3FtwxAaqT9wlFUj6dIkWVp6sNSj.jpg"
+        },
+        {
+          "name": "Austin Valli",
+          "img": "https://image.tmdb.org/t/p/w185/fFxF2dOWYnJyCQtQ6exSlYM59Oz.jpg"
+        },
+        {
+          "name": "Liz McKendry",
+          "img": ""
+        },
+        {
+          "name": "Marisa Brown",
+          "img": "https://image.tmdb.org/t/p/w185/ecFMfRo35DAfUmnZXLMJ6tuSdm9.jpg"
+        },
+        {
+          "name": "Margo Davis",
+          "img": ""
+        },
+        {
+          "name": "Sean Greenhouse",
+          "img": ""
+        },
+        {
+          "name": "Nancy Harding",
+          "img": "https://image.tmdb.org/t/p/w185/ekC4p3IjQzvfXIK9Ji7kZ6bBZom.jpg"
+        },
+        {
+          "name": "Diane Marzec",
+          "img": ""
+        },
+        {
+          "name": "Jeffrey Vincent Thompson",
+          "img": "https://image.tmdb.org/t/p/w185/otw3WLgBb9yYWQ4ojsSx14nM134.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1619544",
       "title": "Crappy Birthday to You",
       "type": "movie",
-      "category": "Movies",
+      "category": "Comedy",
       "categories": [
-        "Movies"
+        "Comedy"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1619544",
@@ -5568,43 +5936,114 @@
       "subtitles": {},
       "trailer": "",
       "year": "2026",
-      "rating": "",
+      "rating": "5.2",
       "poster": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "story": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
+      "cast": [
+        {
+          "name": "Adrián Suar",
+          "img": "https://image.tmdb.org/t/p/w185/a75QAiWiI4jJoGyYY2Tw6ELAkkA.jpg"
+        },
+        {
+          "name": "Griselda Siciliani",
+          "img": "https://image.tmdb.org/t/p/w185/vl8mSPAkc4xr0X3BiO2bzjUbqgn.jpg"
+        },
+        {
+          "name": "Benjamín Vicuña",
+          "img": "https://image.tmdb.org/t/p/w185/wYiCITgYIIfam3pbBIdVzXEtni1.jpg"
+        },
+        {
+          "name": "Violeta Urtizberea",
+          "img": "https://image.tmdb.org/t/p/w185/ke5floraEajWG49AgG04N9ViikI.jpg"
+        },
+        {
+          "name": "Mike Amigorena",
+          "img": "https://image.tmdb.org/t/p/w185/2B8CpZiCVblDnthrHlGV0WKnmvG.jpg"
+        },
+        {
+          "name": "Martín Garabal",
+          "img": "https://image.tmdb.org/t/p/w185/hFgj2qDmVOS9oqjFZymyuYHeLZI.jpg"
+        },
+        {
+          "name": "Mónica Raiola",
+          "img": "https://image.tmdb.org/t/p/w185/zNBz0cUwtbbUMUi5jxlynwKeDGh.jpg"
+        },
+        {
+          "name": "Diego Capusotto",
+          "img": "https://image.tmdb.org/t/p/w185/rHXSrbL3l7gS6M3MSZt3sDjwfoc.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1812061",
       "title": "True to the Game: Quadir's Redemption",
       "type": "movie",
-      "category": "Movies",
+      "category": "Crime",
       "categories": [
-        "Movies"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1812061",
       "subtitle": "",
       "subtitles": {},
-      "trailer": "",
+      "trailer": "https://www.youtube.com/watch?v=agfLvLtNyR4",
       "year": "2026",
-      "rating": "",
+      "rating": "8.7",
       "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
+      "story": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+      "cast": [
+        {
+          "name": "Erica Peeples",
+          "img": "https://image.tmdb.org/t/p/w185/9zqtGPUrCyxcBgZyMD3HHU0kkIt.jpg"
+        },
+        {
+          "name": "Columbus Short",
+          "img": "https://image.tmdb.org/t/p/w185/rUHCNAvu9xOmBP7i9jAABR7j5cg.jpg"
+        },
+        {
+          "name": "Vivica A. Fox",
+          "img": "https://image.tmdb.org/t/p/w185/oIzevp0dqjIxqRQ2VoSzjiDCBt.jpg"
+        },
+        {
+          "name": "Iyana Halley",
+          "img": "https://image.tmdb.org/t/p/w185/4L27vsUPVNDbDWPYtndqLfkt5uA.jpg"
+        },
+        {
+          "name": "Starletta DuPois",
+          "img": "https://image.tmdb.org/t/p/w185/pRa261QaUrK03ERYG26QHYCRP0n.jpg"
+        },
+        {
+          "name": "Andra Fuller",
+          "img": "https://image.tmdb.org/t/p/w185/1d0iKFLWDhsBS03miF6kNL2RobB.jpg"
+        },
+        {
+          "name": "Kris D. Lofton",
+          "img": "https://image.tmdb.org/t/p/w185/Aiyh8YzEn8EpyPPUwQYPd2ZccyH.jpg"
+        },
+        {
+          "name": "Lisa Renee Pitts",
+          "img": "https://image.tmdb.org/t/p/w185/9b0yReVIaTkZpYetW4XIQyYfnl6.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1561834",
       "title": "Last Meal",
       "type": "movie",
-      "category": "Movies",
+      "category": "Romance",
       "categories": [
-        "Movies"
+        "Romance",
+        "Drama"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1561834",
@@ -5612,21 +6051,55 @@
       "subtitles": {},
       "trailer": "",
       "year": "2026",
-      "rating": "",
+      "rating": "7.3",
       "poster": "https://image.tmdb.org/t/p/w500/kdz0fHndmpFKb0iwJvauyPHRAh7.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+      "story": "The passionate love between pianist Sebahat and Bekir is cut short when he vanishes without a trace. Years later, when fate reunites them, they realize that neither time, distance, nor the life Sebahat has built could ever break their bond. Together, they embark on a journey that pushes the very limits of love, loyalty, and sacrifice because some loves are worth fighting for, no matter what.",
+      "cast": [
+        {
+          "name": "Öykü Karayel",
+          "img": "https://image.tmdb.org/t/p/w185/rzMUT2OMgnlsDLKUIdPDM0q2mgf.jpg"
+        },
+        {
+          "name": "Özcan Deniz",
+          "img": "https://image.tmdb.org/t/p/w185/1xugZDdp0vskwozHBSTCIFQPjCV.jpg"
+        },
+        {
+          "name": "Nejat İşler",
+          "img": "https://image.tmdb.org/t/p/w185/xFhmBekB2odhRY335lJ6rWiIdyw.jpg"
+        },
+        {
+          "name": "Helin Kandemir",
+          "img": "https://image.tmdb.org/t/p/w185/9ivMPksoFlRaL1eKRTZu4mkScOQ.jpg"
+        },
+        {
+          "name": "Gonca Vuslateri",
+          "img": "https://image.tmdb.org/t/p/w185/wu2gvPyKKAGEVn1VX5WmHJ5szYI.jpg"
+        },
+        {
+          "name": "Tilbe Saran",
+          "img": "https://image.tmdb.org/t/p/w185/ciN8qfqgII8T45jAAspqv722qXZ.jpg"
+        },
+        {
+          "name": "Özgür Emre Yıldırım",
+          "img": "https://image.tmdb.org/t/p/w185/pekejv4I94Hp1UbLq3G3ksf3jkB.jpg"
+        },
+        {
+          "name": "Ceyda Düvenci",
+          "img": "https://image.tmdb.org/t/p/w185/1lmyMdhQCPuxo8gIjwLpZTUwEza.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1760714",
       "title": "The Faithful Gathering",
       "type": "movie",
-      "category": "Movies",
+      "category": "Comedy",
       "categories": [
-        "Movies"
+        "Comedy"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/1760714",
@@ -5634,43 +6107,128 @@
       "subtitles": {},
       "trailer": "",
       "year": "2026",
-      "rating": "",
+      "rating": "8.3",
       "poster": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+      "story": "On their first night in a new apartment, Rebeca plans a romantic dinner for two while waiting for important medical test results, unaware that her husband Beto accidentally scheduled their church small group's first meeting for the exact same evening.",
+      "cast": [
+        {
+          "name": "Gabriela Saadi",
+          "img": "https://image.tmdb.org/t/p/w185/tDGv00MzznvxxeUXDO53zGc0zz5.jpg"
+        },
+        {
+          "name": "Gil Coelho",
+          "img": "https://image.tmdb.org/t/p/w185/tMT4x616BIefqZPvHQDInKSzANm.jpg"
+        },
+        {
+          "name": "Dan Mendes",
+          "img": "https://image.tmdb.org/t/p/w185/i1PpMPRiD2KLU4rwnEOjLWGv9UM.jpg"
+        },
+        {
+          "name": "Felipe Simas",
+          "img": "https://image.tmdb.org/t/p/w185/emhHtrkhkDfinjr8scpNmw95R71.jpg"
+        },
+        {
+          "name": "Pretha Sousa",
+          "img": "https://image.tmdb.org/t/p/w185/yAQL9MuZBUsMBBU1Jt6vfqPhMdC.jpg"
+        },
+        {
+          "name": "Lara Santana",
+          "img": "https://image.tmdb.org/t/p/w185/q8ydcgSFI42ngp6R8HOZXczf434.jpg"
+        },
+        {
+          "name": "Malu Valle",
+          "img": "https://image.tmdb.org/t/p/w185/ldxDpw8gIoNe8Ls4NehwXitBXE2.jpg"
+        },
+        {
+          "name": "Marco Luque",
+          "img": "https://image.tmdb.org/t/p/w185/cGslk3faypmrZJgpdicuHHFG3QF.jpg"
+        },
+        {
+          "name": "Supla",
+          "img": "https://image.tmdb.org/t/p/w185/oGJaP05ZoVWxMgSM3kkGTpl68ks.jpg"
+        },
+        {
+          "name": "JottaPê﻿",
+          "img": "https://image.tmdb.org/t/p/w185/abA5dh1Ymc1lt0feLKjm1edQF6T.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "332872",
       "title": "Julieta",
       "type": "movie",
-      "category": "Movies",
+      "category": "Drama",
       "categories": [
-        "Movies"
+        "Drama",
+        "Romance"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/332872",
       "subtitle": "",
       "subtitles": {},
-      "trailer": "",
+      "trailer": "https://www.youtube.com/watch?v=fRSv9_3OS7w",
       "year": "2016",
-      "rating": "",
+      "rating": "7.0",
       "poster": "https://image.tmdb.org/t/p/w500/z4aErD1RQQ3alpu3PoUu408HEVc.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yG8iQi4gX0tjUBAvMNsliES3Czy.jpg",
+      "story": "The film spans 30 years in Julieta’s life from a nostalgic 1985 where everything seems hopeful, to 2015 where her life appears to be beyond repair and she is on the verge of madness.",
+      "cast": [
+        {
+          "name": "Emma Suárez",
+          "img": "https://image.tmdb.org/t/p/w185/46VjvDA7znpxJvYmbu4t9PjoGfJ.jpg"
+        },
+        {
+          "name": "Adriana Ugarte",
+          "img": "https://image.tmdb.org/t/p/w185/bn7tsAI8Ot0wb85v5pLp7QJ7SRB.jpg"
+        },
+        {
+          "name": "Daniel Grao",
+          "img": "https://image.tmdb.org/t/p/w185/8pNOwG9UxgHestAriO0N7r5GHN8.jpg"
+        },
+        {
+          "name": "Inma Cuesta",
+          "img": "https://image.tmdb.org/t/p/w185/mzOriC8zIS3HqjGtthO4XwLht6C.jpg"
+        },
+        {
+          "name": "Darío Grandinetti",
+          "img": "https://image.tmdb.org/t/p/w185/l1Gw8OLzw7FehGeQK7pZ5wJOIgF.jpg"
+        },
+        {
+          "name": "Michelle Jenner",
+          "img": "https://image.tmdb.org/t/p/w185/g3JyHqwBcV7g1ds3dHtWkDXyXqb.jpg"
+        },
+        {
+          "name": "Pilar Castro",
+          "img": "https://image.tmdb.org/t/p/w185/4IK4i5pRkuTDVnmB9A7kMS7dbz7.jpg"
+        },
+        {
+          "name": "Nathalie Poza",
+          "img": "https://image.tmdb.org/t/p/w185/ebG1AgIEi9WhUxCREmz4WiKoRtV.jpg"
+        },
+        {
+          "name": "Susi Sánchez",
+          "img": "https://image.tmdb.org/t/p/w185/hsOZ4Hyw3Zu2GnariSg28sUixPV.jpg"
+        },
+        {
+          "name": "Joaquín Notario",
+          "img": "https://image.tmdb.org/t/p/w185/9DMQObL0kvYCxHc2ppd8iUvPyR.jpg"
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "229590",
       "title": "La Tosca",
       "type": "movie",
-      "category": "Movies",
+      "category": "Drama",
       "categories": [
-        "Movies"
+        "Drama"
       ],
       "sourceType": "embed",
       "link": "https://vixsrc.to/movie/229590",
@@ -5678,13 +6236,55 @@
       "subtitles": {},
       "trailer": "",
       "year": "1973",
-      "rating": "",
+      "rating": "7.1",
       "poster": "https://image.tmdb.org/t/p/w500/jyJX4h4F1qBGmNj6UfBoBZPalSb.jpg",
-      "backdrop": "",
-      "story": "",
-      "cast": [],
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7Y1HhvwpmkYsNQ9GYw9tAlO0i2Z.jpg",
+      "story": "Rome, 1800. Napoleon threatens the power of the Church and executions of Jacobins are constant. Angelotti, the most famous of them all has escaped from prison and the chief of police is on his tail. Angelotti is being helped by a painter, lover of \"La Tosca\", a famous singer. The police chief suspects the truth and tries to arouse the jealousy of \"La Tosca\" to catch the escapee.",
+      "cast": [
+        {
+          "name": "Monica Vitti",
+          "img": "https://image.tmdb.org/t/p/w185/fwDSIup9fJHnu7DHlAp20OSTDly.jpg"
+        },
+        {
+          "name": "Vittorio Gassman",
+          "img": "https://image.tmdb.org/t/p/w185/lKYl2gZ0dZnyuEqU2thFzEbO7Ye.jpg"
+        },
+        {
+          "name": "Gigi Proietti",
+          "img": "https://image.tmdb.org/t/p/w185/rgTazZ5DYTHBzARl3IyAAqpJrNL.jpg"
+        },
+        {
+          "name": "Umberto Orsini",
+          "img": "https://image.tmdb.org/t/p/w185/hMDyTrHNtVMiyIsWfImpTQf85jo.jpg"
+        },
+        {
+          "name": "Fiorenzo Fiorentini",
+          "img": "https://image.tmdb.org/t/p/w185/n3U2gyx9nvzfNvdbW4vXfJyRksq.jpg"
+        },
+        {
+          "name": "Gianni Bonagura",
+          "img": "https://image.tmdb.org/t/p/w185/7IPaeFBBM9EHxmB7WjemUixCNDX.jpg"
+        },
+        {
+          "name": "Marisa Fabbri",
+          "img": "https://image.tmdb.org/t/p/w185/uVhJENS9XNZtrGgfct9PdRwsjNk.jpg"
+        },
+        {
+          "name": "Ninetto Davoli",
+          "img": "https://image.tmdb.org/t/p/w185/bOs054IC9yaP2DDKdXdH2OEznES.jpg"
+        },
+        {
+          "name": "Aldo Fabrizi",
+          "img": "https://image.tmdb.org/t/p/w185/uXHLyjiFRzccnYUzP2ENYQEkhVC.jpg"
+        },
+        {
+          "name": "Goffredo Pistoni",
+          "img": ""
+        }
+      ],
       "top10": null,
-      "updatedAt": 1798032679557
+      "updatedAt": 1798032679557,
+      "status": "coming_soon"
     },
     {
       "id": "1092934",
@@ -5883,9 +6483,76 @@
       "cast": [],
       "top10": null,
       "updatedAt": 1798032679557
+    },
+    {
+      "id": "863928",
+      "title": "La mia ombra è tua",
+      "type": "movie",
+      "status": "coming_soon",
+      "category": "Drama",
+      "categories": [
+        "Drama"
+      ],
+      "sourceType": "embed",
+      "link": "https://vixsrc.to/movie/863928",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=qFj7jlwbS2Y",
+      "year": "2022",
+      "rating": "5.2",
+      "poster": "https://image.tmdb.org/t/p/w500/1MYSKYx9T7Ns62jo3dZLiCEN9zM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eUp8PwDT5wgfwYro5nhc7iGyrzK.jpg",
+      "story": "The story of a famous middle-aged writer and a college graduate who embark on a road trip that becomes a cross-generational counterpoint.",
+      "cast": [
+        {
+          "name": "Marco Giallini",
+          "img": "https://image.tmdb.org/t/p/w185/pa8134Q5oVRuC1xBMsQ73mpXN1v.jpg"
+        },
+        {
+          "name": "Giuseppe Maggio",
+          "img": "https://image.tmdb.org/t/p/w185/1AJ9rhEcPhnEDotO4RbF6EvVbDT.jpg"
+        },
+        {
+          "name": "Sidy Diop",
+          "img": ""
+        },
+        {
+          "name": "Anna Manuelli",
+          "img": "https://image.tmdb.org/t/p/w185/iONqVx0tpWYkVQVpAiUzFeFwlZ7.jpg"
+        },
+        {
+          "name": "Massimo Molea",
+          "img": "https://image.tmdb.org/t/p/w185/xbh3P8MTtXEBnDAQRM9Q9pZSgpl.jpg"
+        },
+        {
+          "name": "Isabella Ferrari",
+          "img": "https://image.tmdb.org/t/p/w185/eZkxlvM7JGIl0GkQcNS2uE8HyeB.jpg"
+        }
+      ],
+      "top10": null,
+      "updatedAt": 1798046468890
     }
   ],
   "lastUpdatedMovieTitle": "",
   "feedbacks": [],
-  "movieRequests": []
+  "movieRequests": [
+    {
+      "movieId": "1579433",
+      "title": "Mission: Cross 2",
+      "year": "2026",
+      "user": "Fifa",
+      "device": "Linux; Android 17; SM-S938B Build/CP2A.260605.016; wv",
+      "status": "Pending",
+      "date": "12/25/2026, 4:29:27 PM"
+    },
+    {
+      "movieId": "9962",
+      "title": "The Good Girl",
+      "year": "2002",
+      "user": "Fifa",
+      "device": "Linux; Android 17; SM-S938B Build/CP2A.260605.016; wv",
+      "status": "Pending",
+      "date": "12/25/2026, 4:28:10 PM"
+    }
+  ]
 }
