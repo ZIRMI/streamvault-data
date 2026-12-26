@@ -113,6 +113,257 @@
   },
   "movies": [
     {
+      "id": "656908",
+      "title": "Ramayana: Rise of a Legend",
+      "type": "movie",
+      "category": "Action",
+      "categories": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "sourceType": "embed",
+      "link": "https://vidsrc.party/embed/movie/656908",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=AYkPRN874m8",
+      "year": "2026",
+      "rating": "7.4",
+      "ratingClass": "PG13",
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "story": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "cast": [
+        {
+          "name": "Ranbir Kapoor",
+          "img": "https://image.tmdb.org/t/p/w185/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg"
+        },
+        {
+          "name": "Yash",
+          "img": "https://image.tmdb.org/t/p/w185/es8St0vl9otL1XAAZJKYmNpL3Wy.jpg"
+        },
+        {
+          "name": "Sai Pallavi",
+          "img": "https://image.tmdb.org/t/p/w185/qAPdGKUIUEzLibdgVCey7oKvvME.jpg"
+        },
+        {
+          "name": "Ravi Dubey",
+          "img": "https://image.tmdb.org/t/p/w185/dUhZ0E8nchBkjYV0okWfj4BLxy2.jpg"
+        },
+        {
+          "name": "Arun Govil",
+          "img": "https://image.tmdb.org/t/p/w185/xgefRNWurCiwyLSlpnDGgfMIF7H.jpg"
+        },
+        {
+          "name": "Shobana",
+          "img": "https://image.tmdb.org/t/p/w185/t6niRFC3xCV6hJSuyC9ACWLSVXu.jpg"
+        },
+        {
+          "name": "Lara Dutta",
+          "img": "https://image.tmdb.org/t/p/w185/tt0qUlMx7tlDa8XyhBm6OQPurG0.jpg"
+        },
+        {
+          "name": "Rakul Preet Singh",
+          "img": "https://image.tmdb.org/t/p/w185/4n4MmOFNyxKc4qMfzyapglvDDlF.jpg"
+        },
+        {
+          "name": "Vivek Oberoi",
+          "img": "https://image.tmdb.org/t/p/w185/60T3Q8CsxF4kF6RIHZ1yis2Q0wA.jpg"
+        },
+        {
+          "name": "Adinath Kothare",
+          "img": "https://image.tmdb.org/t/p/w185/mqvDNAFiy2kkFZZUJCyIgM46nm1.jpg"
+        }
+      ],
+      "top10": null,
+      "updatedAt": 1798259494622
+    },
+    {
+      "id": "1395907",
+      "title": "Adhure Hum Adhure Tum",
+      "type": "movie",
+      "category": "Comedy",
+      "categories": [
+        "Comedy",
+        "Romance"
+      ],
+      "sourceType": "embed",
+      "link": "https://vidsrc.party/embed/movie/1395907",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=M2wxzsMf7Fw",
+      "year": "2026",
+      "rating": "10.0",
+      "ratingClass": "NC16",
+      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+      "story": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "cast": [
+        {
+          "name": "Imran Khan",
+          "img": "https://image.tmdb.org/t/p/w185/1LAZWVBxzB3L5vKfwAeTSYaqSox.jpg"
+        },
+        {
+          "name": "Bhumi Pednekar",
+          "img": "https://image.tmdb.org/t/p/w185/bdTjdiCRdnQJOUFoLcAsZKhcb64.jpg"
+        },
+        {
+          "name": "Gurfateh Pirzada",
+          "img": "https://image.tmdb.org/t/p/w185/gfeOmcTUCPoAJytEjxo5SvkKObb.jpg"
+        },
+        {
+          "name": "Cyrus Sahukar",
+          "img": "https://image.tmdb.org/t/p/w185/pbWpYLBK6xlG4OkHXPTJGHFn36f.jpg"
+        },
+        {
+          "name": "Preeti Mamgain",
+          "img": ""
+        },
+        {
+          "name": "Gauahar Khan",
+          "img": "https://image.tmdb.org/t/p/w185/95PB71HAHg8sVXA6aPzVqAURKkl.jpg"
+        },
+        {
+          "name": "Genelia D'Souza Deshmukh",
+          "img": "https://image.tmdb.org/t/p/w185/q4g6maGv227VuxGQdtNfyJ1SKXR.jpg"
+        }
+      ],
+      "top10": null,
+      "updatedAt": 1798259167877
+    },
+    {
+      "id": "1322273",
+      "title": "Aakasamlo Oka Tara",
+      "type": "movie",
+      "category": "Drama",
+      "categories": [
+        "Drama",
+        "Romance"
+      ],
+      "sourceType": "embed",
+      "link": "https://vidsrc.party/embed/movie/1322273",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://youtu.be/Htpi1NTywPQ?is=vmiDSutVysyiIzN2",
+      "year": "2026",
+      "rating": "9.3",
+      "ratingClass": "",
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
+      "story": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "cast": [
+        {
+          "name": "Dulquer Salmaan",
+          "img": "https://image.tmdb.org/t/p/w185/cKngC3leAnZRXTzg0N8N2DYn4HY.jpg"
+        },
+        {
+          "name": "Satvika Veeravalli",
+          "img": "https://image.tmdb.org/t/p/w185/1XfbOSUiCwjuniHTc0hk4pylW7d.jpg"
+        },
+        {
+          "name": "Shruti Haasan",
+          "img": "https://image.tmdb.org/t/p/w185/1zYJuSccSA45VVBdgozpRcL99Rd.jpg"
+        },
+        {
+          "name": "Ruhani Sharma",
+          "img": "https://image.tmdb.org/t/p/w185/qHqcCQuchi6GmeNYubE9VhDRptz.jpg"
+        },
+        {
+          "name": "Swasika",
+          "img": "https://image.tmdb.org/t/p/w185/8yK9hU5mHsDZykKwwefuo1ZvgWd.jpg"
+        },
+        {
+          "name": "Murali Sharma",
+          "img": "https://image.tmdb.org/t/p/w185/8m4L7L9lK4Z2YK4Jg97pMbA0Le5.jpg"
+        },
+        {
+          "name": "Gautham Vasudev Menon",
+          "img": "https://image.tmdb.org/t/p/w185/qOFycWPpr3Hi4kVXKWnTTKCAnGk.jpg"
+        },
+        {
+          "name": "Nassar",
+          "img": "https://image.tmdb.org/t/p/w185/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg"
+        },
+        {
+          "name": "Praveen",
+          "img": "https://image.tmdb.org/t/p/w185/aBegVOvddJViXAPBL5k8MXnZCYA.jpg"
+        },
+        {
+          "name": "Rajkumar Kasireddy",
+          "img": "https://image.tmdb.org/t/p/w185/u7kPoGR1d3Xuo633V4hIBdhiLdm.jpg"
+        }
+      ],
+      "top10": null,
+      "updatedAt": 1798259050737
+    },
+    {
+      "id": "1260649",
+      "title": "Jumanji: Open World",
+      "type": "movie",
+      "category": "Adventure",
+      "categories": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "sourceType": "embed",
+      "link": "https://vidsrc.party/embed/movie/1260649",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
+      "year": "2026",
+      "rating": "7.5",
+      "ratingClass": "PG13",
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "story": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "cast": [
+        {
+          "name": "Dwayne Johnson",
+          "img": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "name": "Kevin Hart",
+          "img": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "img": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Karen Gillan",
+          "img": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "img": "https://image.tmdb.org/t/p/w185/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        },
+        {
+          "name": "Morgan Turner",
+          "img": "https://image.tmdb.org/t/p/w185/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+        },
+        {
+          "name": "Madison Iseman",
+          "img": "https://image.tmdb.org/t/p/w185/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "img": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+        },
+        {
+          "name": "Brittany O'Grady",
+          "img": "https://image.tmdb.org/t/p/w185/bNuz4XvSbvYw229j9gkO24qzsQm.jpg"
+        },
+        {
+          "name": "Burn Gorman",
+          "img": "https://image.tmdb.org/t/p/w185/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg"
+        }
+      ],
+      "top10": null,
+      "updatedAt": 1798258341437
+    },
+    {
       "id": "1579433",
       "title": "Mission: Cross 2",
       "type": "movie",
@@ -122,14 +373,14 @@
         "Comedy"
       ],
       "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1579433",
+      "link": "https://vidsrc.party/embed/movie/1579433",
       "subtitle": "",
       "subtitles": {},
       "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
       "year": "2026",
-      "rating": "7.3",
+      "rating": "7.5",
       "ratingClass": "NC16",
-      "poster": "https://image.tmdb.org/t/p/w500/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
       "story": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
       "cast": [
@@ -174,8 +425,73 @@
           "img": "https://image.tmdb.org/t/p/w185/f9s0y70NyRLxhzfqA46hREqBfVX.jpg"
         }
       ],
-      "top10": 9,
-      "updatedAt": 1798216235904
+      "top10": null,
+      "updatedAt": 1798257634923
+    },
+    {
+      "id": "1145110",
+      "title": "King",
+      "type": "movie",
+      "category": "Action",
+      "categories": [
+        "Action",
+        "Thriller"
+      ],
+      "sourceType": "embed",
+      "link": "https://vidsrc.party/embed/movie/1145110",
+      "subtitle": "",
+      "subtitles": {},
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+      "year": "2026",
+      "rating": "7.0",
+      "ratingClass": "NR",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "story": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "img": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+        },
+        {
+          "name": "Suhana Khan",
+          "img": "https://image.tmdb.org/t/p/w185/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
+        },
+        {
+          "name": "Deepika Padukone",
+          "img": "https://image.tmdb.org/t/p/w185/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
+        },
+        {
+          "name": "Anil Kapoor",
+          "img": "https://image.tmdb.org/t/p/w185/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
+        },
+        {
+          "name": "Jackie Shroff",
+          "img": "https://image.tmdb.org/t/p/w185/1UNJypgEyuihUW2avLLVYj76jie.jpg"
+        },
+        {
+          "name": "Kareena Kapoor Khan",
+          "img": "https://image.tmdb.org/t/p/w185/kp9xnwDALUt6nuPBGuJHlvnxGnM.jpg"
+        },
+        {
+          "name": "Abhishek Bachchan",
+          "img": "https://image.tmdb.org/t/p/w185/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
+        },
+        {
+          "name": "Rani Mukerji",
+          "img": "https://image.tmdb.org/t/p/w185/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
+        },
+        {
+          "name": "Jaideep Ahlawat",
+          "img": "https://image.tmdb.org/t/p/w185/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
+        },
+        {
+          "name": "Raghav Juyal",
+          "img": "https://image.tmdb.org/t/p/w185/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
+        }
+      ],
+      "top10": 10,
+      "updatedAt": 1798257197312
     },
     {
       "id": "950028",
@@ -1670,13 +1986,15 @@
         "Crime"
       ],
       "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1375441",
+      "link": "https://vidsrc.party/embed/movie/1375441",
       "subtitle": "",
       "subtitles": {},
       "trailer": "https://www.youtube.com/watch?v=C0NZa01qTRU",
       "year": "2026",
       "rating": "6.7",
+      "ratingClass": "",
       "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "backdrop": "",
       "story": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "cast": [
         {
@@ -1720,7 +2038,8 @@
           "img": "https://image.tmdb.org/t/p/w185/tSF6XmXDikrKZbFUeoDnafXxKjT.jpg"
         }
       ],
-      "top10": null
+      "top10": null,
+      "updatedAt": 1798259441216
     },
     {
       "id": "1562642",
@@ -1732,13 +2051,15 @@
         "Thriller"
       ],
       "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1562642",
+      "link": "https://vidsrc.party/embed/movie/1562642",
       "subtitle": "",
       "subtitles": {},
       "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
       "year": "2026",
       "rating": "8.3",
+      "ratingClass": "",
       "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop": "",
       "story": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "cast": [
         {
@@ -1782,7 +2103,8 @@
           "img": "https://image.tmdb.org/t/p/w185/trZRsEMAdaMnGwYvy7j0P8l7jpL.jpg"
         }
       ],
-      "top10": null
+      "top10": 7,
+      "updatedAt": 1798257785732
     },
     {
       "id": "858035",
@@ -2453,68 +2775,6 @@
         {
           "name": "Joanne Wilson",
           "img": ""
-        }
-      ],
-      "top10": null
-    },
-    {
-      "id": "1421903",
-      "title": "Werwulf",
-      "type": "movie",
-      "category": "Horror",
-      "categories": [
-        "Horror",
-        "Fantasy"
-      ],
-      "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1421903",
-      "subtitle": "",
-      "subtitles": {},
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
-      "year": "2026",
-      "rating": "8.0",
-      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "story": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "cast": [
-        {
-          "name": "Aaron Taylor-Johnson",
-          "img": "https://image.tmdb.org/t/p/w185/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
-        },
-        {
-          "name": "Lily-Rose Depp",
-          "img": "https://image.tmdb.org/t/p/w185/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
-        },
-        {
-          "name": "Willem Dafoe",
-          "img": "https://image.tmdb.org/t/p/w185/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
-        },
-        {
-          "name": "Vidal Arzoni",
-          "img": "https://image.tmdb.org/t/p/w185/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
-        },
-        {
-          "name": "Bodhi Rae Breathnach",
-          "img": "https://image.tmdb.org/t/p/w185/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
-        },
-        {
-          "name": "Ralph Ineson",
-          "img": "https://image.tmdb.org/t/p/w185/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
-        },
-        {
-          "name": "Ned Dennehy",
-          "img": "https://image.tmdb.org/t/p/w185/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
-        },
-        {
-          "name": "Jack Morris",
-          "img": "https://image.tmdb.org/t/p/w185/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
-        },
-        {
-          "name": "Jan Bijvoet",
-          "img": "https://image.tmdb.org/t/p/w185/vEiLdWybj3tt92KN67JCIvYj6vP.jpg"
-        },
-        {
-          "name": "Valeriia Karaman",
-          "img": "https://image.tmdb.org/t/p/w185/qPbtMxEbcNOenBOq1kiHSi7oNcZ.jpg"
         }
       ],
       "top10": null
@@ -3371,13 +3631,15 @@
         "Adventure"
       ],
       "sourceType": "embed",
-      "link": "https://vixsrc.to/movie/1300968",
+      "link": "https://vidsrc.party/embed/movie/1300968",
       "subtitle": "",
       "subtitles": {},
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "year": "2026",
       "rating": "7.6",
+      "ratingClass": "",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": "",
       "story": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "cast": [
         {
@@ -3421,7 +3683,8 @@
           "img": "https://image.tmdb.org/t/p/w185/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
         }
       ],
-      "top10": null
+      "top10": null,
+      "updatedAt": 1798259892438
     },
     {
       "id": "1381071",
@@ -6536,15 +6799,6 @@
   "lastUpdatedMovieTitle": "",
   "feedbacks": [],
   "movieRequests": [
-    {
-      "movieId": "1579433",
-      "title": "Mission: Cross 2",
-      "year": "2026",
-      "user": "Fifa",
-      "device": "Linux; Android 17; SM-S938B Build/CP2A.260605.016; wv",
-      "status": "Pending",
-      "date": "12/25/2026, 4:29:27 PM"
-    },
     {
       "movieId": "9962",
       "title": "The Good Girl",
